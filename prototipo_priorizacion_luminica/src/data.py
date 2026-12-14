@@ -51,7 +51,9 @@ def load_zones(path_or_buffer) -> pd.DataFrame:
 
 
 def default_data_path() -> Path:
-    regional = Path("data/viirs_coquimbo.csv")
+    """Ruta de datos resuelta respecto de la carpeta del proyecto, no del cwd."""
+    project_root = Path(__file__).resolve().parents[1]
+    regional = project_root / "data" / "viirs_coquimbo.csv"
     if regional.exists():
         return regional
-    return Path("data/viirs_tololo.csv")
+    return project_root / "data" / "viirs_tololo.csv"
