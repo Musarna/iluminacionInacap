@@ -1,0 +1,14 @@
+{
+  "model_version": "duriscoe-screening-v3",
+  "zones": 1620,
+  "runs": 10,
+  "median_ms": 6.5960894999079756,
+  "max_ms": 8.713159000762971,
+  "hu08_target_ms": 10000,
+  "hu08_pass": true,
+  "hu09_reproducible": true,
+  "screening_profile_coverage_pct": 100.0,
+  "screening_detected_zones": 1353,
+  "data_warnings": [],
+  "note": "Mide el motor local; no incluye red/PostGIS. El screening no altera el ranking principal."
+}
